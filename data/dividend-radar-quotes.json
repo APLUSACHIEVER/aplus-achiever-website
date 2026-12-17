@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T06:10:28.073732+00:00",
+  "generatedAt": "2026-12-17T18:22:26.890083+00:00",
   "source": "Eastmoney public quote API",
   "quotes": {
     "600031": {
       "name": "三一重工",
-      "price": 17.59,
-      "change": -0.31,
-      "changePct": -1.73,
+      "price": 17.6,
+      "change": -0.3,
+      "changePct": -1.68,
       "pe": null
     },
     "600585": {
@@ -18,30 +18,30 @@
     },
     "600507": {
       "name": "方大特钢",
-      "price": 3.77,
-      "change": -0.05,
-      "changePct": -1.31,
+      "price": 3.76,
+      "change": -0.06,
+      "changePct": -1.57,
       "pe": null
     },
     "600010": {
       "name": "包钢股份",
-      "price": 1.85,
-      "change": -0.01,
-      "changePct": -0.54,
+      "price": 1.86,
+      "change": 0.0,
+      "changePct": 0.0,
       "pe": null
     },
     "600350": {
       "name": "山东高速",
-      "price": 10.42,
-      "change": -0.05,
-      "changePct": -0.48,
+      "price": 10.44,
+      "change": -0.03,
+      "changePct": -0.29,
       "pe": null
     },
     "600050": {
       "name": "中国联通",
-      "price": 4.17,
-      "change": -0.01,
-      "changePct": -0.24,
+      "price": 4.19,
+      "change": 0.01,
+      "changePct": 0.24,
       "pe": null
     }
   }
